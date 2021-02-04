@@ -1,0 +1,45 @@
+= Coding And Naming conventions =
+
+There are a few rules in Wicked Havens
+
+== C++ coding rules ==
+
+* Include only what you need
+* Forward declare
+** preferably in member declaration
+** every time you're using it
+*** except when class is related, then do it at the top of your header
+* Use UE4 common conventions
+** Pascal Case
+** braces on next line
+** space before <code>if</code> and <code>for</code> parentheses
+* <code>auto</code> is OK when obvious (before a Cast)
+** not using <code>auto</code> is fine
+* guard all pointers
+* avoid module dependancies at all costs
+* use c++ casts, not C-Style  
+** use <code>static_cast</code> instead of <code>(Type)MyVariable</code> 
+** prefer ** <code>Cast</code> to <code>dynamic_cast</code>
+** avoid <code>const_cast</code>, these are a hack 
+*** if you do need one, please justify your action in a comment
+
+== Blueprint and Asset names ==
+
+{|
+|Material<ref name="Material"> Please add context after after the prefix, like <code>UI</code> for example</ref>
+|<code>M_</code>
+|-
+|Material Instance *
+|<code>MI_</code>
+|-
+|Blueprint Class
+|<code>BP_</code>
+|-
+|Widget Blueprint Class
+|<code>WBP_</code>
+|-
+|Data Asset
+|<code>WBP_</code>
+|}
+
+
