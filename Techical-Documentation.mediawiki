@@ -3,4 +3,6 @@ Some systems in WH are custom made and requieres the designer knowledge in order
 
 === Links ===
 
- - [[AI System|WH_AI]]
+*[[WH_AI|AI]]
+*[[WH_Save|Save Subsystem]]
+*[[WH_Character|Characters]]
