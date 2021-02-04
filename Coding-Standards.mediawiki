@@ -26,7 +26,7 @@ There are a few rules in Wicked Havens
 == Blueprint and Asset names ==
 
 {|
-|Material<ref name="Material"> Please add context after after the prefix, like <code>UI</code> for example</ref>
+|Material<ref name="Material"> Please add context after after the prefix, like <code>UI</code>. <code>ENV</code>, etc. for example <code>M_UI_AnimatedButton</code></ref>
 |<code>M_</code>
 |-
 |Material Instancel<ref name="Material"></ref>
