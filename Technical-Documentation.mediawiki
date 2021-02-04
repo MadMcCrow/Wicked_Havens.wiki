@@ -6,3 +6,4 @@ Some systems in WH are custom made and requieres the designer knowledge in order
 *[[WH_AI|AI]]
 *[[WH_Save|Save Subsystem]]
 *[[WH_Character|Characters]]
+*[[Coding Standards|Coding and naming conventions]]
