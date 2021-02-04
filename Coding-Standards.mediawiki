@@ -38,8 +38,14 @@ There are a few rules in Wicked Havens
 |Widget Blueprint Class
 |<code>WBP_</code>
 |-
-|Data Asset
-|<code>WBP_</code>
+|Data Asset <ref name="Asset"> replace <code>[A-Z]</code> by the appropriate capital letter or letters to best describe your asset </ref>  
+|<code>[A-Z]A_</code>
+|-
+|BehaviorTree
+|<code>BT_</code>
+|-
+|BlackBoard
+|<code>BB_</code>
 |}
 <references/>
 
