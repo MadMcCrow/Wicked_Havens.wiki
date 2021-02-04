@@ -29,7 +29,7 @@ There are a few rules in Wicked Havens
 |Material<ref name="Material"> Please add context after after the prefix, like <code>UI</code> for example</ref>
 |<code>M_</code>
 |-
-|Material Instance *
+|Material Instancel<ref name="Material"></ref>
 |<code>MI_</code>
 |-
 |Blueprint Class
